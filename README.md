@@ -1,3 +1,9 @@
+# ZeroEfforts blog demo
+
+Next.js app for **blog list → detail** and **embed** tests against your API (`PORT=3001 npm run dev` → http://localhost:3001). See `.env.local.example`.
+
+---
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started

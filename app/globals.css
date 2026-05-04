@@ -17,7 +17,40 @@
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+/* Blog article HTML from API */
+.prose-blog {
+  line-height: 1.75;
+  font-size: 1.0625rem;
+}
+.prose-blog :where(p) {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+.prose-blog :where(h2, h3) {
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+.prose-blog :where(ul, ol) {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+.prose-blog :where(img) {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  margin: 1.5rem 0;
+}
+.prose-blog :where(a) {
+  color: #a78bfa;
+  text-decoration: underline;
+}
+.prose-blog :where(a:hover) {
+  color: #c4b5fd;
 }
 
 @layer utilities {
