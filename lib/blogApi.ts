@@ -1,5 +1,5 @@
 export const getApiBase = () =>
-  (process.env.NEXT_PUBLIC_API_URL || "http://localhost:5001").replace(/\/$/, "");
+  (process.env.NEXT_PUBLIC_API_URL || "https://surpriseking.in").replace(/\/$/, "");
 
 export type BlogCard = {
   title: string;
@@ -49,7 +49,7 @@ export async function getBlogListPosts(): Promise<{
     }
 
     const postTok =
-      process.env.NEXT_PUBLIC_ZE_BLOG_EMBED_TOKEN || "b2a8b1b7fff00418";
+      process.env.NEXT_PUBLIC_ZE_BLOG_EMBED_TOKEN || "8ccbe6e1f3eaa149";
     const res = await fetch(`${api}/api/blog-embed/post/${encodeURIComponent(postTok)}`, {
       cache: "no-store",
     });

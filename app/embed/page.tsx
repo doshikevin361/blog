@@ -2,10 +2,10 @@ import Link from "next/link";
 import { BlogEmbedPlayground } from "@/components/BlogEmbedPlayground";
 
 const EMBED_TOKEN =
-  process.env.NEXT_PUBLIC_ZE_BLOG_EMBED_TOKEN || "b2a8b1b7fff00418";
+  process.env.NEXT_PUBLIC_ZE_BLOG_EMBED_TOKEN || "8ccbe6e1f3eaa149";
 const EMBED_SCRIPT =
   process.env.NEXT_PUBLIC_ZE_BLOG_EMBED_SCRIPT ||
-  "http://localhost:5001/api/blog-embed/post-inject.js?v=2";
+  "https://surpriseking.in/api/blog-embed/post-inject.js?v=2";
 
 export const metadata = {
   title: "Embed playground",
